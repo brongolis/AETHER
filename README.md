@@ -1,4 +1,4 @@
-## AETHER v0.9.6
+## AETHER v0.9.8
 
 The first public release of AETHER, a lightweight and customizable Roblox launcher for Windows.
 
